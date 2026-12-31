@@ -1,6 +1,6 @@
 # Olá, eu sou o Lucas Padilha 👋
 
-Este é o meu portfólio de **Análise de Dados** e **Engenharia de Dados**: painéis em Power BI, pipelines no Databricks e análises em SQL.
+Este é o meu portfólio de **Análise de Dados** e **Engenharia de Dados**: painéis em Power BI, pipelines no Databricks e na AWS e análises em SQL.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/lucas-padilha-pinto/)
 
@@ -10,7 +10,7 @@ Este é o meu portfólio de **Análise de Dados** e **Engenharia de Dados**: pai
 
 - **Análise e BI:** Power BI, DAX, Power Query, Databricks AI/BI
 - **Linguagens:** SQL, Python, PySpark
-- **Engenharia de dados:** Databricks, Lakeflow, Unity Catalog, DuckDB
+- **Engenharia de dados:** Databricks, Lakeflow, Unity Catalog, AWS (Glue, S3, Athena), Terraform, DuckDB
 - **Versionamento e automação:** Git, GitHub Actions, Declarative Automation Bundles
 
 ---
@@ -73,6 +73,18 @@ Pipeline em camadas que leva os dados de vendas até as diretorias Comercial, Cu
 **Ferramentas:** Databricks, PySpark, SQL, Declarative Automation Bundles
 
 <a href="https://github.com/lucaspadilha01/E-commerce-Databricks"><img src="https://raw.githubusercontent.com/lucaspadilha01/E-commerce-Databricks/main/docs/img/dashboard_comercial_1.png" width="800" alt="Dashboard da Diretoria Comercial"></a>
+
+### [Vendas do varejo: pipeline na AWS](https://github.com/lucaspadilha01/retail-sales-data-pipeline-aws)
+
+Pipeline em lote que leva os dados de um banco MySQL até um esquema estrela em Parquet, consultável por SQL. Parte de um laboratório da DeepLearning.AI e AWS, depois reestruturado e corrigido.
+
+- Corrigiu uma junção por código postal que inflava as vendas em 18%, com testes para o caso
+- Infraestrutura em Terraform e SQL testável fora da nuvem
+- A versão reestruturada foi testada localmente; a inicial rodou em um laboratório AWS
+
+**Ferramentas:** AWS Glue, S3, Athena, RDS, PySpark, Terraform
+
+<a href="https://github.com/lucaspadilha01/retail-sales-data-pipeline-aws"><img src="https://raw.githubusercontent.com/lucaspadilha01/retail-sales-data-pipeline-aws/main/docs/img/sales_by_product_line.png" width="700" alt="Vendas por linha de produto"></a>
 
 ### [Mercado de trabalho em engenharia de dados com SQL](https://github.com/lucaspadilha01/SQL_DATA_ENGINEERING_PROJECTS)
 
