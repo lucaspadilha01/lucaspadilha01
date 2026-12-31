@@ -91,3 +91,13 @@ Pipeline em lote que leva os dados de um banco MySQL até um esquema estrela em 
 Análise de vagas em um data warehouse em esquema estrela: quais habilidades são mais pedidas, quais pagam mais e quais equilibram os dois.
 
 **Ferramentas:** SQL, DuckDB
+
+---
+
+## Automação e IoT
+
+### [TCC: controle de um reator CSTR com ESP32](https://github.com/lucaspadilha01/TCC2-CSTR)
+
+Sistema que mede e controla nível, temperatura e agitação de um reator de bancada e envia 10 leituras para a nuvem a cada 3 segundos.
+
+**Ferramentas:** C++, ESP32, PID, MQTT, IBM Cloud
